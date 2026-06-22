@@ -1,0 +1,37 @@
+# Build directories
+build/
+build-*/
+cmake-build-*/
+out/
+
+# IDE / editor
+.idea/
+.vscode/
+*.swp
+*.swo
+*~
+
+# Language
+__pycache__/
+*.pyc
+*.pyo
+*.egg-info/
+
+# Toolchain / SDK
+compile_commands.json
+.clangd
+.cache/
+
+# Simulator generated data
+sim/data/
+sim/plots/
+
+# Knowledge graph
+graphify-out/
+
+# opencode
+.opencode/node_modules/
+
+# System
+.DS_Store
+Thumbs.db
